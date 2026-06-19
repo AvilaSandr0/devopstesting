@@ -1,6 +1,6 @@
 name: React CI/CD Pipeline
 
-# This trddiggers the workflow on pushes and pull requests to the main branch
+# This niggers the workflow on pushes and pull requests to the main branch
 on:
   push:
     branches:
@@ -64,8 +64,8 @@ jobs:
 
       - name: Deploy to Vercel
         env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}  # Pulls Vercel token from GitHub secrets
-        run: npx vercel --prod --yes --token $VERCEL_TOKEN 
+          VERSEL_TOKEN: ${{ secrets.VERSEL_TOKEN }}  # Pulls Vercel token from GitHub secrets
+        run: npx vercel --prod --yes --token $VERSEL_TOKEN 
         #run: npx vercel --prod  # Runs the Vercel deployment in production mode
         #env:
-        #  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}  # Uses the Vercel token from GitHub Secrets
+        #  VERSEL_TOKEN: ${{ secrets.VERSEL_TOKEN }}  # Uses the Vercel token from GitHub Secrets
